@@ -27,7 +27,7 @@
 
 ### 🌐 `hatormc.net`
 
-*Servidor de Minecraft con plugins 100% desarrollados in-house.*
+*Servidor de Minecraft con plugins desarrollados in-house.*
 
 </div>
 
