@@ -67,8 +67,8 @@ HatorMC Network
 
 ## 🔗 Links
 
-[![Web](https://img.shields.io/badge/Website-hatormc.net-0CFFCE?style=flat-square&logo=google-chrome&logoColor=white)](https://hatormc.net)
-[![Discord](https://img.shields.io/badge/Discord-Unirse-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/hatormc)
+[![Web](https://img.shields.io/badge/Website-hatormc.net-0CFFCE?style=flat-square&logo=google-chrome&logoColor=white)](https://tienda.hatormc.net)
+[![Discord](https://img.shields.io/badge/Discord-Unirse-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/invite/CwAJKAfSWR)
 
 ---
 
